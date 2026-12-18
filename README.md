@@ -1,34 +1,35 @@
 ## Hi there 👋
 
-```typescript
-const me = {
-  role: "Product Engineer",
-  languages: ["en_US", "ru_RU"],
-  code: ["Go", "TypeScript"],
-  tech: {
-    common: {
-      api: ["REST", "gRPC", "OpenAPI"],
-      db: ["PostgreSQL", "MongoDB", "Redis", "S3"],
-      devOps: ["Docker", "GitHub Actions"],
-      arch: ["Clean Architecture", "Microservices"],
-    },
-    go: {
-      router: ["go-chi", "std router"],
-      dbTools: ["sqlc", "pgx", "go-migrate"],
-      obs: ["Prometheus", "Grafana", "Loki", "Tempo", "OpenTelemetry"],
-      test: ["testify", "mockery"],
-    },
-    ts: {
-      runtime: ["Bun"],
-      framework: ["Hono"],
-      validation: ["Zod"],
-      orm: ["Prisma"],
-    },
-  },
-  currentFocus:
-    "Building scalable backend systems with strong observability and clean architecture",
-  funFact: "Ex-Product Designer turned Backend Developer",
-};
+```go
+type Stack map[string][]string
+
+var me = map[string]any{
+	"role":      "Product Engineer",
+	"languages": []string{"en_US", "ru_RU"},
+	"code":      []string{"Go", "TypeScript"},
+	"tech": map[string]Stack{
+		"common": {
+			"api":    {"REST", "gRPC", "OpenAPI"},
+			"db":     {"PostgreSQL", "MongoDB", "Redis", "S3"},
+			"devOps": {"Docker", "GitHub Actions"},
+			"arch":   {"Clean Architecture", "Microservices"},
+		},
+		"go": {
+			"router":  {"go-chi", "std router"},
+			"dbTools": {"sqlc", "pgx", "go-migrate"},
+			"obs":     {"Prometheus", "Grafana", "Loki", "Tempo", "OpenTelemetry"},
+			"test":    {"testify", "mockery"},
+		},
+		"ts": {
+			"runtime":    {"Bun"},
+			"framework":  {"Hono"},
+			"validation": {"Zod"},
+			"orm":        {"Prisma"},
+		},
+	},
+	"currentFocus": "Building scalable backend systems with strong observability and clean architecture",
+	"funFact":      "Ex-Product Designer turned Backend Developer",
+}
 ```
 
 <!--
